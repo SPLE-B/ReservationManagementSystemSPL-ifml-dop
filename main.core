@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="ASCII"?>
-<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_0Ofa8EdpEfGB28V2DbemaQ">
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_0Ofa8EdpEfGB28V2DbemaQ">
   <interactionFlowModel id="_3b_RsEdpEfGB28V2DbemaQ">
     <interactionFlowModelElements xsi:type="core:ViewContainer" id="_3cAf0EdpEfGB28V2DbemaQ" name="Home" isXOR="true"/>
     <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_a23SYEh8EfGfS44y06AMZQ" name="Rating">
@@ -47,6 +47,14 @@
       <viewElementEvents id="_dd0H8EzZEfGZ4ZceE57zww" name="Cancellation">
         <outInteractionFlows xsi:type="core:NavigationFlow" id="_d2KWgEzZEfGZ4ZceE57zww">
           <targetInteractionFlowElement xsi:type="core:ViewContainer" href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </outInteractionFlows>
+      </viewElementEvents>
+    </interactionFlowModelElements>
+    <interactionFlowModelElements xsi:type="ext:IFMLMenu" id="_GXqPgFOOEfGxn8QtHyjOLA" name="Dynamic">
+      <annotations text="Dynamic"/>
+      <viewElementEvents id="_K8ynkFOOEfGxn8QtHyjOLA" name="Dynamic">
+        <outInteractionFlows xsi:type="core:NavigationFlow" id="_M0ESQFOOEfGxn8QtHyjOLA">
+          <targetInteractionFlowElement xsi:type="dop-extension:ModifiedViewContainer" href="Dynamic.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
         </outInteractionFlows>
       </viewElementEvents>
     </interactionFlowModelElements>
