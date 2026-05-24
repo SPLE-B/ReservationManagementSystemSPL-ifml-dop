@@ -56,7 +56,7 @@
       </interactionFlowModelElement>
       <interactionFlowModelElement xsi:type="core:IFMLAction" id="_Xj3t8ExpEfGmhuROO-RZsA" name="Save Pricing" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
         <annotations text="POST"/>
-        <actionEvents id="_8nt3UE4aEfGfQ-O4LGdsAA">
+        <actionEvents id="_8nt3UE4aEfGfQ-O4LGdsAA" name="">
           <outInteractionFlows xsi:type="core:NavigationFlow" id="_fLuQIExpEfGmhuROO-RZsA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
         </actionEvents>
       </interactionFlowModelElement>
