@@ -31,7 +31,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="BookingType.core#/"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_eNG9sExnEfGmhuROO-RZsA" name="Pricing" repPath="#_eND6YExnEfGmhuROO-RZsA" changeId="1779202966524">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_eNG9sExnEfGmhuROO-RZsA" name="Pricing" repPath="#_eND6YExnEfGmhuROO-RZsA" changeId="1779358949145">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']"/>
         <target xmi:type="core:IFMLModel" href="Pricing.core#/"/>
       </ownedRepresentationDescriptors>
@@ -7311,7 +7311,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4aox0xzEfGmhuROO-RZsA"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_U4aowUxzEfGmhuROO-RZsA" fontName="Segoe UI"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4aowkxzEfGmhuROO-RZsA" x="1290" y="930" width="80" height="80"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4aowkxzEfGmhuROO-RZsA" x="1275" y="930" width="80" height="80"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_sRJTAEzREfGZ4ZceE57zww" type="2001" element="_sLqWHEzREfGZ4ZceE57zww">
           <children xmi:type="notation:Node" xmi:id="_sRJTA0zREfGZ4ZceE57zww" type="5002">
@@ -7753,17 +7753,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_U4bP0ExzEfGmhuROO-RZsA" type="4001" element="_U0MQKExzEfGmhuROO-RZsA" source="__ghlgExvEfGmhuROO-RZsA" target="_U4aowExzEfGmhuROO-RZsA">
           <children xmi:type="notation:Node" xmi:id="_U4bP1ExzEfGmhuROO-RZsA" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP1UxzEfGmhuROO-RZsA" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP1UxzEfGmhuROO-RZsA" y="-11"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_U4bP1kxzEfGmhuROO-RZsA" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP10xzEfGmhuROO-RZsA" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP10xzEfGmhuROO-RZsA" x="-1" y="9"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_U4bP2ExzEfGmhuROO-RZsA" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP2UxzEfGmhuROO-RZsA" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U4bP2UxzEfGmhuROO-RZsA" x="-1" y="9"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_U4bP0UxzEfGmhuROO-RZsA"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_U4bP0kxzEfGmhuROO-RZsA" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U4bP00xzEfGmhuROO-RZsA" points="[0, 0, 766, 793]$[-766, -793, 0, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U4bP00xzEfGmhuROO-RZsA" points="[121, 20, -384, -67]$[465, 80, -40, -7]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_U4bP2kxzEfGmhuROO-RZsA" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_U4bP20xzEfGmhuROO-RZsA" id="(0.5,0.5)"/>
         </edges>
@@ -8029,6 +8029,9 @@
     <ownedDiagramElements xmi:type="diagram:DNode" uid="_Uza0LkxzEfGmhuROO-RZsA" name="PUT" incomingEdges="_U0MQKExzEfGmhuROO-RZsA" width="8" height="8" resizeKind="NSEW">
       <target xmi:type="core:Annotation" href="Pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@annotations.0"/>
       <semanticElements xmi:type="core:Annotation" href="Pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@annotations.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
       <ownedStyle xmi:type="diagram:Note" uid="_Uza0L0xzEfGmhuROO-RZsA" labelSize="9" showIcon="false" borderColor="209,209,209" labelPosition="node" color="255,245,181">
         <description xmi:type="style:NoteDescription" href="platform:/plugin/IFMLEditorDesign/description/IFML.odesign#//@ownedViewpoints[name='IFML_Core']/@ownedRepresentations[name='IFMLDiagram']/@defaultLayer/@nodeMappings[name='Annotation']/@style"/>
       </ownedStyle>
