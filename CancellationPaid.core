@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="ASCII"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_UubDcF2DEfGXns8lqEjT7g">
+  <interactionFlowModel id="_amo0AF2DEfGXns8lqEjT7g">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_amr3UF2DEfGXns8lqEjT7g" name="CancellationPaid">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_o7ziwF2DEfGXns8lqEjT7g" name="Modified ViewContainer">
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_4WpgIF2DEfGXns8lqEjT7g" name="Table Cancellation Paid">
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_BSI0cF2EEfGXns8lqEjT7g" name="CancellationPaid List Data" uniformResourceIdentifier="call/cancellationpaid/list">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_SPKWQF2EEfGXns8lqEjT7g" name="Refund Amount" featureConcept="//@domainModel/@domainElements.43">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_TFx1MF2EEfGXns8lqEjT7g" name="Penalty Fee" featureConcept="//@domainModel/@domainElements.44">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+            <modifies href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_pRZi0F2EEfGXns8lqEjT7g" name="Add CancellationPaid Page">
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_ynRGAF2EEfGXns8lqEjT7g" name="Form Cancellation Paid">
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_8DehwF2EEfGXns8lqEjT7g" name="refundAmount">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_-p-p8F2EEfGXns8lqEjT7g" name="refundAmount">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_9DMSUF2EEfGXns8lqEjT7g" name="penaltyFee">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="__TLX8F2EEfGXns8lqEjT7g" name="penaltyFee">
+              <annotations text="isCurrency"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+          <modifies href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <modifies href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <uses href="Cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_UubDcV2DEfGXns8lqEjT7g">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UuiYMF2DEfGXns8lqEjT7g" name="BookingTypeImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_doq7cELFEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_QF2DEfGXns8lqEjT7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_KzSe8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_QV2DEfGXns8lqEjT7g" name="bookingDate">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_LQyTQELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_Ql2DEfGXns8lqEjT7g" name="statusBooking">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_MTKWQELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_Q12DEfGXns8lqEjT7g" name="totalPrice">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_Mk5mgELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_RF2DEfGXns8lqEjT7g" name="createdAt">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_MpGxEELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_RV2DEfGXns8lqEjT7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_k18doELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_Uui_Rl2DEfGXns8lqEjT7g" name="PricingImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_wd8_YELFEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_R12DEfGXns8lqEjT7g" name="idPricing">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_qZ5gUELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_SF2DEfGXns8lqEjT7g" name="basePrice">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_tlEb0ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_SV2DEfGXns8lqEjT7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#__eOj0ELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_Uui_Sl2DEfGXns8lqEjT7g" name="PaymentImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_TRaXQELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_S12DEfGXns8lqEjT7g" name="idPayment">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_0Ozv8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_TF2DEfGXns8lqEjT7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_39N7YELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_TV2DEfGXns8lqEjT7g" name="amount">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_-HSQ8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_Tl2DEfGXns8lqEjT7g" name="statusPayment">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_BVbn8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uui_T12DEfGXns8lqEjT7g" name="metodePayment">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_Fmf0gELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmUF2DEfGXns8lqEjT7g" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_XJbxsELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmUV2DEfGXns8lqEjT7g" name="idNotification">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_PFW7oELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmUl2DEfGXns8lqEjT7g" name="message">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_SbB28ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmU12DEfGXns8lqEjT7g" name="typeMessage">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_V7Lj8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmVF2DEfGXns8lqEjT7g" name="statusMessage">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_YevF0ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmVV2DEfGXns8lqEjT7g" name="CancellationImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_mdP6AELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmVl2DEfGXns8lqEjT7g" name="idCancellation">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_fQg7oELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmV12DEfGXns8lqEjT7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_ixWlIELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmWF2DEfGXns8lqEjT7g" name="reason">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_kw1JkELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmWV2DEfGXns8lqEjT7g" name="cancelledAt">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_nLLsIELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmWl2DEfGXns8lqEjT7g" name="RatingImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_qH-fUELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmW12DEfGXns8lqEjT7g" name="idRating">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_sQO6YELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmXF2DEfGXns8lqEjT7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_3rgD0ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmXV2DEfGXns8lqEjT7g" name="score">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_6qGi8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmXl2DEfGXns8lqEjT7g" name="ResourceImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_dMTywELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmX12DEfGXns8lqEjT7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_qxKe4ELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmYF2DEfGXns8lqEjT7g" name="name">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_wqGoMELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmYV2DEfGXns8lqEjT7g" name="typeResource">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_0GBVcELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmYl2DEfGXns8lqEjT7g" name="location">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_4iHtUELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmY12DEfGXns8lqEjT7g" name="PricingImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_iu-TEFN9EfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmZF2DEfGXns8lqEjT7g" name="peakPercentage">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_61H24FOBEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmZV2DEfGXns8lqEjT7g">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_L3qx4VOCEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmZl2DEfGXns8lqEjT7g" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_siICQF0MEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmZ12DEfGXns8lqEjT7g" name="targetEmail">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_KW8V4F0NEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmaF2DEfGXns8lqEjT7g" name="notificationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_GOk84F0OEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_UujmaV2DEfGXns8lqEjT7g" name="CancellationImpl">
+      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_bqCeoF1rEfGvBt6mHMDp7Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uujmal2DEfGXns8lqEjT7g" name="refundAmount">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_kW-ZkF1rEfGvBt6mHMDp7Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uujma12DEfGXns8lqEjT7g" name="penaltyFee">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_vfJA0F1rEfGvBt6mHMDp7Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmbF2DEfGXns8lqEjT7g" name="cancellationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_9N4BsF1rEfGvBt6mHMDp7Q"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_UujmbV2DEfGXns8lqEjT7g">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_L3sAAVOCEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uujmbl2DEfGXns8lqEjT7g" name="notificationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_GOmLAF0OEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_Uujmb12DEfGXns8lqEjT7g" name="cancellationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_9N5P0V1rEfGvBt6mHMDp7Q"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>
