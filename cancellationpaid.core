@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_EvSJkF2sEfGvmuzulXFRIA" name="reservation-uml">
+  <interactionFlowModel id="_EvSJkV2sEfGvmuzulXFRIA">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_EvSJk12sEfGvmuzulXFRIA" name="CancellationPaid">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_EvSwoF2sEfGvmuzulXFRIA" name="Table CancellationPaid Page">
+        <annotations text="/cancellationpaid"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.12/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_EvSwqF2sEfGvmuzulXFRIA" name="Add">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_EvSwqV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+            <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_EvSwoV2sEfGvmuzulXFRIA" name="Table CancellationPaid">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_EvSwq12sEfGvmuzulXFRIA" name="Edit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_EvSwrF2sEfGvmuzulXFRIA">
+              <parameterBindingGroup id="_EvSwrV2sEfGvmuzulXFRIA">
+                <parameterBindings id="_EvSwrl2sEfGvmuzulXFRIA" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewElementEvents xsi:type="dop-extension:RemovedViewElementEvent" id="_971jAF2vEfGvmuzulXFRIA" name="Edit">
+            <removes href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_EvSwol2sEfGvmuzulXFRIA" name="cancellationpaid" uniformResourceIdentifier="call/cancellationpaid/list">
+            <parameters id="_EvSwo12sEfGvmuzulXFRIA" name="idCancellation" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsF2sEfGvmuzulXFRIA" name="Refundamount" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsl2sEfGvmuzulXFRIA" name="Penaltyfee" featureConcept="//@domainModel/@domainElements.2"/>
+            <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_EvY3QF2sEfGvmuzulXFRIA" name="Add CancellationPaid Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/cancellationpaid/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_EvY3QV2sEfGvmuzulXFRIA" name="Add CancellationPaid">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_EvY3Ql2sEfGvmuzulXFRIA" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_EvY3Q12sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3RF2sEfGvmuzulXFRIA" name="Refundamount">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_EvY3RV2sEfGvmuzulXFRIA" name="refundAmount"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3Rl2sEfGvmuzulXFRIA" name="Penaltyfee">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_EvY3R12sEfGvmuzulXFRIA" name="penaltyFee"/>
+          </viewComponentParts>
+          <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_EvY3SF2sEfGvmuzulXFRIA" name="Save CancellationPaid" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_EvY3SV2sEfGvmuzulXFRIA" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_EvY3Sl2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <uses href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_EvSJkl2sEfGvmuzulXFRIA">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_EvaFYF2sEfGvmuzulXFRIA" name="CancellationImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_XUbR0F2CEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_EvSwsV2sEfGvmuzulXFRIA" name="refundAmount">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_fzl2gF2CEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_EvSws12sEfGvmuzulXFRIA" name="penaltyFee">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_jkkNwF2CEfGmiKV8TutqEg"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

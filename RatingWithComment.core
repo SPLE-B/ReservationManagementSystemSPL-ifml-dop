@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="ASCII"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_A4AvIF2CEfGjCoBCLIsS7g">
+  <interactionFlowModel id="_DxGcIF2CEfGjCoBCLIsS7g">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_DxI4YF2CEfGjCoBCLIsS7g" name="RatingWithComment">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_EJ4vkF2CEfGjCoBCLIsS7g" name="Rating Page">
+        <annotations text="/rating"/>
+        <inInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.9/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_1I5xwF2DEfGjCoBCLIsS7g" name="Give Rating">
+          <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_3Ob64F2DEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_cx4ZAF2CEfGjCoBCLIsS7g" name="List Rating">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_CBWRkF2JEfGjCoBCLIsS7g" name="Change">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_TOXXMF2JEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_1qplMF2JEfGjCoBCLIsS7g">
+                <parameterBindings id="_5U0w4F2JEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@viewElements.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_eAW-UF2CEfGjCoBCLIsS7g" name="Rating List Data" uniformResourceIdentifier="call/comment/list">
+            <parameters id="_fnRNkF2JEfGjCoBCLIsS7g" name="idRating" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_fmPXAF2CEfGjCoBCLIsS7g" name="Comment" featureConcept="//@domainModel/@domainElements.57"/>
+            <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_FwQ3gF2CEfGjCoBCLIsS7g" name="Add Rating Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/rating/add"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_5RwdgF2DEfGjCoBCLIsS7g" name="Kembali">
+          <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_6jAqAF2DEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_ae5NQF2DEfGjCoBCLIsS7g" name="Add Rating Form">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_VJ0wkF2EEfGjCoBCLIsS7g" name="Save">
+            <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_XPpNkF2EEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_ipepEF2DEfGjCoBCLIsS7g" name="Comment">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_jbLLwF2DEfGjCoBCLIsS7g" name="komentar"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_tVITcF2DEfGjCoBCLIsS7g" name="Resource List Data" uniformResourceIdentifier="call/resource/list">
+            <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_Gib7UF2CEfGjCoBCLIsS7g" name="Update Rating Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/rating/update/:idRating"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_BS4zoF2KEfGjCoBCLIsS7g" name="Kembali ">
+          <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_FfsyUF2KEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_FbZv4F2EEfGjCoBCLIsS7g" name="Update Rating Form">
+          <parameters id="_u61eQF2JEfGjCoBCLIsS7g" name="idRating" direction="inout"/>
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_dI6HAF2EEfGjCoBCLIsS7g" name="Save">
+            <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_ikrzMF2EEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_IvQGQF2EEfGjCoBCLIsS7g" name="Rating Detail Data" uniformResourceIdentifier="call/comment/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_Loj1sF2EEfGjCoBCLIsS7g" name="Comment">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_M2qAgF2EEfGjCoBCLIsS7g" name="komentar"/>
+            </subViewComponentParts>
+            <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+        </viewElements>
+        <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_V547kF2EEfGjCoBCLIsS7g" name="Save Comment" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:AddedActionEvent" id="_WdILgF2EEfGjCoBCLIsS7g" name="AddedActionEvent">
+          <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_Xu2SEF2EEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+        <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_g9fL4F2EEfGjCoBCLIsS7g" name="Update Comment" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_9DoaYF2IEfGjCoBCLIsS7g" name="idRating"/>
+        <actionEvents xsi:type="dop-extension:AddedActionEvent" id="_iAIUoF2EEfGjCoBCLIsS7g" name="AddedActionEvent">
+          <outInteractionFlows xsi:type="dop-extension:AddedNavigationFlow" id="_jArysF2EEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+        <modifies href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+      </interactionFlowModelElement>
+      <uses href="Rating.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_A4AvIV2CEfGjCoBCLIsS7g">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4ID4F2CEfGjCoBCLIsS7g" name="BookingTypeImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_doq7cELFEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq8F2CEfGjCoBCLIsS7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_KzSe8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq8V2CEfGjCoBCLIsS7g" name="bookingDate">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_LQyTQELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq8l2CEfGjCoBCLIsS7g" name="statusBooking">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_MTKWQELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq812CEfGjCoBCLIsS7g" name="totalPrice">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_Mk5mgELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq9F2CEfGjCoBCLIsS7g" name="createdAt">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_MpGxEELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq9V2CEfGjCoBCLIsS7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_k18doELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4Iq9l2CEfGjCoBCLIsS7g" name="PricingImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_wd8_YELFEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq912CEfGjCoBCLIsS7g" name="idPricing">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_qZ5gUELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq-F2CEfGjCoBCLIsS7g" name="basePrice">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_tlEb0ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4Iq-V2CEfGjCoBCLIsS7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#__eOj0ELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSAF2CEfGjCoBCLIsS7g" name="PaymentImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_TRaXQELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSAV2CEfGjCoBCLIsS7g" name="idPayment">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_0Ozv8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSAl2CEfGjCoBCLIsS7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_39N7YELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSA12CEfGjCoBCLIsS7g" name="amount">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_-HSQ8ELHEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSBF2CEfGjCoBCLIsS7g" name="statusPayment">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_BVbn8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSBV2CEfGjCoBCLIsS7g" name="metodePayment">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_Fmf0gELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSBl2CEfGjCoBCLIsS7g" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_XJbxsELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSB12CEfGjCoBCLIsS7g" name="idNotification">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_PFW7oELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSCF2CEfGjCoBCLIsS7g" name="message">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_SbB28ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSCV2CEfGjCoBCLIsS7g" name="typeMessage">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_V7Lj8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSCl2CEfGjCoBCLIsS7g" name="statusMessage">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_YevF0ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSC12CEfGjCoBCLIsS7g" name="CancellationImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_mdP6AELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSDF2CEfGjCoBCLIsS7g" name="idCancellation">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_fQg7oELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSDV2CEfGjCoBCLIsS7g" name="idBooking">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_ixWlIELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSDl2CEfGjCoBCLIsS7g" name="reason">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_kw1JkELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSD12CEfGjCoBCLIsS7g" name="cancelledAt">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_nLLsIELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSEF2CEfGjCoBCLIsS7g" name="RatingImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_qH-fUELGEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSEV2CEfGjCoBCLIsS7g" name="idRating">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_sQO6YELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSEl2CEfGjCoBCLIsS7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_3rgD0ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSE12CEfGjCoBCLIsS7g" name="score">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_6qGi8ELIEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSFF2CEfGjCoBCLIsS7g" name="ResourceImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_dMTywELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSFV2CEfGjCoBCLIsS7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_qxKe4ELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSFl2CEfGjCoBCLIsS7g" name="name">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_wqGoMELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSF12CEfGjCoBCLIsS7g" name="typeResource">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_0GBVcELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSGF2CEfGjCoBCLIsS7g" name="location">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_4iHtUELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSGV2CEfGjCoBCLIsS7g" name="PricingImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_iu-TEFN9EfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSGl2CEfGjCoBCLIsS7g" name="peakPercentage">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_61H24FOBEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSG12CEfGjCoBCLIsS7g">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_L3qx4VOCEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSHF2CEfGjCoBCLIsS7g" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_siICQF0MEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSHV2CEfGjCoBCLIsS7g" name="targetEmail">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_KW8V4F0NEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSHl2CEfGjCoBCLIsS7g" name="notificationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_GOk84F0OEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSH12CEfGjCoBCLIsS7g" name="PaymentImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#__GJuwF1nEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSIF2CEfGjCoBCLIsS7g" name="namaMerchant">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_L2yIoF1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSIV2CEfGjCoBCLIsS7g" name="paymentimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_ezGosF1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSIl2CEfGjCoBCLIsS7g" name="PaymentImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_wzNYIF1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSI12CEfGjCoBCLIsS7g" name="namaBankAsal">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_8jST8F1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSJF2CEfGjCoBCLIsS7g" name="noRekAsal">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_HiYewF1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSJV2CEfGjCoBCLIsS7g" name="paymentimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_NfyRUl1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSJl2CEfGjCoBCLIsS7g" name="BookingTypeImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_jAZ6IF1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSJ12CEfGjCoBCLIsS7g" name="jumlahHari">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_meX10F1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSKF2CEfGjCoBCLIsS7g" name="bookingtypeimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_xX15wl1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSKV2CEfGjCoBCLIsS7g" name="BookingTypeImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_4KlY4F1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSKl2CEfGjCoBCLIsS7g" name="jamMulai">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_OW_wsF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSK12CEfGjCoBCLIsS7g" name="jamSelesai">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_Syiu8F1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSLF2CEfGjCoBCLIsS7g" name="bookingtypeimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_V0GbcV1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLDomainConcept" id="_A4JSLV2CEfGjCoBCLIsS7g" name="RatingImpl">
+      <classifier xsi:type="uml:Class" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_hgRusF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSLl2CEfGjCoBCLIsS7g" name="komentar">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_n5-bsF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSL12CEfGjCoBCLIsS7g" name="ratingimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_yKMHQV1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSMF2CEfGjCoBCLIsS7g">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_L3sAAVOCEfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSMV2CEfGjCoBCLIsS7g" name="notificationimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_GOmLAF0OEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSMl2CEfGjCoBCLIsS7g" name="paymentimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_ezHPwV1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSM12CEfGjCoBCLIsS7g" name="paymentimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_Nfy4YF1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSNF2CEfGjCoBCLIsS7g" name="bookingtypeimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_xX2g0V1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSNV2CEfGjCoBCLIsS7g" name="bookingtypeimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_V0GbdF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_A4JSNl2CEfGjCoBCLIsS7g" name="ratingimpl">
+      <structuralFeature xsi:type="uml:Property" href="../ReservationManagementSystemSPL-uml-dop/reservation-uml.uml#_yKOjgF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

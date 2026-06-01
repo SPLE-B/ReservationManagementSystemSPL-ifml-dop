@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_hp1fEF2FEfGjCoBCLIsS7g" name="reservation-uml">
+  <interactionFlowModel id="_hp1fEV2FEfGjCoBCLIsS7g">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_hp1fE12FEfGjCoBCLIsS7g" name="BankTransfer">
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_hp2GIF2FEfGjCoBCLIsS7g" name="Table BankTransfer Page">
+        <annotations text="/banktransfer"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.4/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp2GKF2FEfGjCoBCLIsS7g" name="Add">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp2GKV2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_hp2GIV2FEfGjCoBCLIsS7g" name="Table BankTransfer">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp2GJF2FEfGjCoBCLIsS7g" name="Detail">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp2GJV2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_hp2GJl2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_hp2GJ12FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp2GK12FEfGjCoBCLIsS7g" name="Edit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp2GLF2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_hp2GLV2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_hp2GLl2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_hp2GIl2FEfGjCoBCLIsS7g" name="banktransfer" uniformResourceIdentifier="call/banktransfer/list">
+            <parameters id="_hp2GI12FEfGjCoBCLIsS7g" name="idPayment" direction="out"/>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_hp8MwF2FEfGjCoBCLIsS7g" name="Detail BankTransfer Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/banktransfer/:idPayment"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp8MwV2FEfGjCoBCLIsS7g" name="Kembali">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp8Mwl2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedDetail" id="_hp8Mw12FEfGjCoBCLIsS7g" name="Detail BankTransfer">
+          <parameters id="_hp8MxF2FEfGjCoBCLIsS7g" name="idPayment"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp8Mxl2FEfGjCoBCLIsS7g" name="Delete">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp8Mx12FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1">
+              <parameterBindingGroup id="_hp8MyF2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_hp8MyV2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_hp8MxV2FEfGjCoBCLIsS7g" name="Detail BankTransfer" uniformResourceIdentifier="call/banktransfer/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_hp8M0V2FEfGjCoBCLIsS7g" name="Nama Bank Asal">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.46"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_hp8M0l2FEfGjCoBCLIsS7g" name="Nomor Rekening Asal">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.47"/>
+            </subViewComponentParts>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_hp8MzF2FEfGjCoBCLIsS7g" name="Konfirmasi Hapus BankTransfer" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0" isModal="true">
+          <parameters id="_hp8Myl2FEfGjCoBCLIsS7g" name="idPayment"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_hp8MzV2FEfGjCoBCLIsS7g" name="Konfirmasi">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp8Mzl2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_hp8Mz12FEfGjCoBCLIsS7g">
+                <parameterBindings id="_hp8M0F2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0"/>
+          </viewElementEvents>
+        </viewElements>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_hp8z0F2FEfGjCoBCLIsS7g" name="Delete BankTransfer" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_hp8z0V2FEfGjCoBCLIsS7g" name="idPayment"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_hp8z0l2FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp8z012FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_hp8z1F2FEfGjCoBCLIsS7g" name="Add BankTransfer Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/banktransfer/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_hp8z1V2FEfGjCoBCLIsS7g" name="Add BankTransfer">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_hp8z1l2FEfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp8z112FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_hp8z2F2FEfGjCoBCLIsS7g" name="Nama Bank Asal">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_hp8z2V2FEfGjCoBCLIsS7g" name="namaBankAsal"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_hp9a4F2FEfGjCoBCLIsS7g" name="Nomor Rekening Asal">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_hp9a4V2FEfGjCoBCLIsS7g" name="noRekAsal"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_HPlQAF2UEfGjCoBCLIsS7g" name="Booking List Data" uniformResourceIdentifier="call/bookingtype/list">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.3"/>
+          </viewComponentParts>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+        </viewElements>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_hp9a4l2FEfGjCoBCLIsS7g" name="Save BankTransfer" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_hp9a412FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp9a5F2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_hp9a5V2FEfGjCoBCLIsS7g" name="Edit BankTransfer Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="/banktransfer/edit/:idPayment"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_hp9a5l2FEfGjCoBCLIsS7g" name="Edit BankTransfer">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_hp9a6V2FEfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp9a6l2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_hp9a612FEfGjCoBCLIsS7g">
+                <parameterBindings id="_hp9a7F2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_hp9a512FEfGjCoBCLIsS7g" name="BankTransfer Data" uniformResourceIdentifier="call/banktransfer/detail">
+            <parameters id="_hp9a6F2FEfGjCoBCLIsS7g" name="idPayment" direction="inout"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_hp9a7V2FEfGjCoBCLIsS7g" name="Nama Bank Asal">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_hp9a7l2FEfGjCoBCLIsS7g" name="namaBankAsal"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_hp9a712FEfGjCoBCLIsS7g" name="Nomor Rekening Asal">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_hp9a8F2FEfGjCoBCLIsS7g" name="noRekAsal"/>
+            </subViewComponentParts>
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+        </viewElements>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_hp-B8F2FEfGjCoBCLIsS7g" name="Update BankTransfer" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_hp-B8V2FEfGjCoBCLIsS7g" name="id_payment"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_hp-B8l2FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_hp-B812FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6"/>
+      </interactionFlowModelElement>
+      <uses href="payment.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_hp1fEl2FEfGjCoBCLIsS7g">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_hp-B9F2FEfGjCoBCLIsS7g" name="PaymentImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_wzNYIF1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_hp2GMV2FEfGjCoBCLIsS7g" name="namaBankAsal">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_8jST8F1oEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_hp2GM12FEfGjCoBCLIsS7g" name="noRekAsal">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_HiYewF1pEfGmiKV8TutqEg"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

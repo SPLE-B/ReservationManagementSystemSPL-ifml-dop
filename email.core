@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_ERh2kF2sEfGvmuzulXFRIA" name="reservation-uml">
+  <interactionFlowModel id="_ERh2kV2sEfGvmuzulXFRIA">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_ERh2k12sEfGvmuzulXFRIA" name="Email">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_ERidoF2sEfGvmuzulXFRIA" name="Table Email Page">
+        <annotations text="/email"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.13/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_ERidqF2sEfGvmuzulXFRIA" name="Add">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_ERidqV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+            <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_ERidoV2sEfGvmuzulXFRIA" name="Table Email">
+          <viewElementEvents xsi:type="dop-extension:RemovedViewElementEvent" id="_FfZJIF2yEfGvmuzulXFRIA" name="Edit">
+            <removes href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_ERidol2sEfGvmuzulXFRIA" name="email" uniformResourceIdentifier="call/email/list">
+            <parameters id="_ERido12sEfGvmuzulXFRIA" name="idNotification" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_ERidsF2sEfGvmuzulXFRIA" name="Targetemail">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.40"/>
+            </subViewComponentParts>
+            <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_ERn9NF2sEfGvmuzulXFRIA" name="Add Email Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/email/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_ERn9NV2sEfGvmuzulXFRIA" name="Add Email">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_ERn9Nl2sEfGvmuzulXFRIA" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_ERn9N12sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_ERn9OF2sEfGvmuzulXFRIA" name="Targetemail">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_ERn9OV2sEfGvmuzulXFRIA" name="targetEmail"/>
+          </viewComponentParts>
+          <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_ERokQF2sEfGvmuzulXFRIA" name="Save Email" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_ERokQV2sEfGvmuzulXFRIA" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_ERokQl2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <uses href="notification.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_ERh2kl2sEfGvmuzulXFRIA">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_ERpLUF2sEfGvmuzulXFRIA" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_siICQF0MEfGFs8thxWCwYQ"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_ERidsV2sEfGvmuzulXFRIA" name="targetEmail">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_KW8V4F0NEfGFs8thxWCwYQ"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

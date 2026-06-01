@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_h0M8AF2FEfGjCoBCLIsS7g" name="reservation-uml">
+  <interactionFlowModel id="_h0M8AV2FEfGjCoBCLIsS7g">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_h0M8A12FEfGjCoBCLIsS7g" name="SessionBased">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_h0NjEF2FEfGjCoBCLIsS7g" name="Table SessionBased Page">
+        <annotations text="/booking"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.7/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0NjGF2FEfGjCoBCLIsS7g" name="Add">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0NjGV2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_h0NjEV2FEfGjCoBCLIsS7g" name="Table SessionBased">
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0NjFF2FEfGjCoBCLIsS7g" name="Detail">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0NjFV2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_h0NjFl2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_h0NjF12FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0NjG12FEfGjCoBCLIsS7g" name="Edit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0NjHF2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_h0NjHV2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_h0NjHl2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_h0NjEl2FEfGjCoBCLIsS7g" name="sessionbased" uniformResourceIdentifier="call/sessionbased/list">
+            <parameters id="_h0NjE12FEfGjCoBCLIsS7g" name="idBooking" direction="out"/>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_h0TCoF2FEfGjCoBCLIsS7g" name="Detail SessionBased Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/booking/:idBooking"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0TCoV2FEfGjCoBCLIsS7g" name="Kembali">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0TCol2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedDetail" id="_h0TCo12FEfGjCoBCLIsS7g" name="Detail SessionBased">
+          <parameters id="_h0TCpF2FEfGjCoBCLIsS7g" name="idBooking"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0TCpl2FEfGjCoBCLIsS7g" name="Delete">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0TCp12FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1">
+              <parameterBindingGroup id="_h0TCqF2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_h0TCqV2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_h0TCpV2FEfGjCoBCLIsS7g" name="Detail SessionBased" uniformResourceIdentifier="call/sessionbased/detail">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_h0TpsF2FEfGjCoBCLIsS7g" name="Jam Mulai">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.53"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_h0TpsV2FEfGjCoBCLIsS7g" name="Jam Selesai">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.54"/>
+            </subViewComponentParts>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_h0TCrF2FEfGjCoBCLIsS7g" name="Konfirmasi Hapus SessionBased" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0" isModal="true">
+          <parameters id="_h0TCql2FEfGjCoBCLIsS7g" name="idBooking"/>
+          <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_h0TCrV2FEfGjCoBCLIsS7g" name="Konfirmasi">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0TCrl2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_h0TCr12FEfGjCoBCLIsS7g">
+                <parameterBindings id="_h0TCsF2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0"/>
+          </viewElementEvents>
+        </viewElements>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_h0Tpsl2FEfGjCoBCLIsS7g" name="Delete SessionBased" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_h0Tps12FEfGjCoBCLIsS7g" name="idBooking"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_h0TptF2FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0TptV2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_h0UQwF2FEfGjCoBCLIsS7g" name="Add SessionBased Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/booking/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_h0UQwV2FEfGjCoBCLIsS7g" name="Add SessionBased">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_h0UQwl2FEfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0UQw12FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_h0UQxF2FEfGjCoBCLIsS7g" name="Jam Mulai">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_h0UQxV2FEfGjCoBCLIsS7g" name="jamMulai"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_h0UQxl2FEfGjCoBCLIsS7g" name="Jam Selesai">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_h0UQx12FEfGjCoBCLIsS7g" name="jamSelesai"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_6r-iUF2PEfGjCoBCLIsS7g" name="Resource List Data" uniformResourceIdentifier="call/resource/list">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.3"/>
+          </viewComponentParts>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0"/>
+        </viewElements>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_h0U30F2FEfGjCoBCLIsS7g" name="Save SessionBased" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_h0U30V2FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0U30l2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_h0U3012FEfGjCoBCLIsS7g" name="Edit SessionBased Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="/booking/edit/:idBooking"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_h0U31F2FEfGjCoBCLIsS7g" name="Edit SessionBased">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_h0U3112FEfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0U32F2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_h0U32V2FEfGjCoBCLIsS7g">
+                <parameterBindings id="_h0U32l2FEfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+              <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_h0U31V2FEfGjCoBCLIsS7g" name="SessionBased Data" uniformResourceIdentifier="call/sessionbased/detail">
+            <parameters id="_h0U31l2FEfGjCoBCLIsS7g" name="idBooking" direction="inout"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_h0U3212FEfGjCoBCLIsS7g" name="Jam Mulai">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_h0U33F2FEfGjCoBCLIsS7g" name="jamMulai"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_h0U33V2FEfGjCoBCLIsS7g" name="Jam Selesai">
+              <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_h0U33l2FEfGjCoBCLIsS7g" name="jamSelesai"/>
+            </subViewComponentParts>
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0"/>
+        </viewElements>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_h0U3312FEfGjCoBCLIsS7g" name="Update SessionBased" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_h0U34F2FEfGjCoBCLIsS7g" name="idBooking"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_h0U34V2FEfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_h0U34l2FEfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6"/>
+      </interactionFlowModelElement>
+      <uses href="bookingtype.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_h0M8Al2FEfGjCoBCLIsS7g">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_h0Ve4F2FEfGjCoBCLIsS7g" name="BookingTypeImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_4KlY4F1pEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_h0NjIV2FEfGjCoBCLIsS7g" name="jamMulai">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_OW_wsF1qEfGmiKV8TutqEg"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_h0NjI12FEfGjCoBCLIsS7g" name="jamSelesai">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_Syiu8F1qEfGmiKV8TutqEg"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

@@ -6,25 +6,17 @@
         <annotations text="/rating"/>
         <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
         <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
-        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@actionEvents.0/@outInteractionFlows.0"/>
-        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@actionEvents.0/@outInteractionFlows.0"/>
-        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElementEvents.0/@outInteractionFlows.0"/>
         <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.1/@viewElementEvents.0/@outInteractionFlows.0"/>
         <viewElementEvents id="_RQOaMEh6EfGfS44y06AMZQ" name="Give Rating">
           <outInteractionFlows xsi:type="core:NavigationFlow" id="_YmSo0Eh6EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
         </viewElementEvents>
         <viewElements xsi:type="ext:List" id="_U_aCsEhvEfGfS44y06AMZQ" name="List Rating">
           <viewElementEvents id="_sAD64EhvEfGfS44y06AMZQ" name="Change">
-            <outInteractionFlows xsi:type="core:NavigationFlow" id="_HGxzEEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_HGxzEEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
               <parameterBindingGroup id="_OSnHoEh8EfGfS44y06AMZQ">
-                <parameterBindings id="_O0XJ0Eh8EfGfS44y06AMZQ" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@viewElements.0/@parameters.0"/>
-              </parameterBindingGroup>
-            </outInteractionFlows>
-          </viewElementEvents>
-          <viewElementEvents id="_APp5UEhzEfGfS44y06AMZQ" name="Remove">
-            <outInteractionFlows xsi:type="core:NavigationFlow" id="_6i208Eh6EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
-              <parameterBindingGroup id="_-WQ1IEh6EfGfS44y06AMZQ">
-                <parameterBindings id="__DfHgEh6EfGfS44y06AMZQ" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+                <parameterBindings id="_O0XJ0Eh8EfGfS44y06AMZQ" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@parameters.0"/>
               </parameterBindingGroup>
             </outInteractionFlows>
           </viewElementEvents>
@@ -65,22 +57,15 @@
           <outInteractionFlows xsi:type="core:NavigationFlow" id="_h2vggEh6EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
         </actionEvents>
       </interactionFlowModelElement>
-      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_4Lt-cEh6EfGfS44y06AMZQ" name="Delete Rating" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
-        <annotations text="DELETE"/>
-        <parameters id="_8sez4Eh6EfGfS44y06AMZQ" name="idRating"/>
-        <actionEvents id="_7vsbgEh6EfGfS44y06AMZQ">
-          <outInteractionFlows xsi:type="core:NavigationFlow" id="_8Q65QEh6EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
-        </actionEvents>
-      </interactionFlowModelElement>
       <interactionFlowModelElement xsi:type="core:ViewContainer" id="_DAtLAEh7EfGfS44y06AMZQ" name="Update Rating Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
-        <annotations text="/rating/update"/>
+        <annotations text="/rating/update/:idRating"/>
         <viewElementEvents id="_QNe44Eh8EfGfS44y06AMZQ" name="Kembali">
           <outInteractionFlows xsi:type="core:NavigationFlow" id="_SEnZoEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
         </viewElementEvents>
         <viewElements xsi:type="ext:Form" id="_IahvYEh7EfGfS44y06AMZQ" name="Update Rating Form">
           <parameters id="_Kzys0Eh7EfGfS44y06AMZQ" name="idRating" direction="inout"/>
           <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_ClCtQEh8EfGfS44y06AMZQ" name="Save">
-            <outInteractionFlows xsi:type="core:NavigationFlow" id="_FM3EEEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5"/>
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_FM3EEEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
           </viewElementEvents>
           <viewComponentParts xsi:type="core:DataBinding" id="_NGAAAEh7EfGfS44y06AMZQ" name="Rating Detail Data" uniformResourceIdentifier="call/rating/detail">
             <subViewComponentParts xsi:type="ext:SimpleField" id="_3P4y4Eh7EfGfS44y06AMZQ" name="Rating Score">
@@ -90,7 +75,7 @@
           </viewComponentParts>
         </viewElements>
       </interactionFlowModelElement>
-      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_EEAloEh8EfGfS44y06AMZQ" name="Update Rating" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_EEAloEh8EfGfS44y06AMZQ" name="Update Rating" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
         <annotations text="PUT"/>
         <actionEvents id="_F9TpkEh8EfGfS44y06AMZQ">
           <outInteractionFlows xsi:type="core:NavigationFlow" id="_Gi1_kEh8EfGfS44y06AMZQ" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:dop-extension="http://amanah.cs.ui.ac.id/ifml/dop" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_EM84kF2sEfGvmuzulXFRIA" name="reservation-uml">
+  <interactionFlowModel id="_EM84kV2sEfGvmuzulXFRIA">
+    <interactionFlowModelElements xsi:type="dop-extension:DeltaModuleDefinition" id="_EM84k12sEfGvmuzulXFRIA" name="Dynamic">
+      <annotations text="AddedFeature"/>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_EM9foF2sEfGvmuzulXFRIA" name="Table Dynamic Page">
+        <annotations text="/dynamic"/>
+        <inInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.11/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents xsi:type="dop-extension:ModifiedViewElementEvent" id="_EM9fqF2sEfGvmuzulXFRIA" name="Add">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_EM9fqV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+            <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="dop-extension:ModifiedList" id="_EM9foV2sEfGvmuzulXFRIA" name="Table Dynamic">
+          <viewElementEvents xsi:type="dop-extension:RemovedViewElementEvent" id="_cZEzcF2uEfGvmuzulXFRIA" name="Edit">
+            <removes href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_EM9fol2sEfGvmuzulXFRIA" name="dynamic" uniformResourceIdentifier="call/dynamic/list">
+            <parameters id="_EM9fo12sEfGvmuzulXFRIA" name="idPricing" direction="out"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EM9fsF2sEfGvmuzulXFRIA" name="Peakpercentage">
+              <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.37"/>
+            </subViewComponentParts>
+            <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
+          </viewComponentParts>
+          <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
+        </viewElements>
+        <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedViewContainer" id="_ENC_NF2sEfGvmuzulXFRIA" name="Add Dynamic Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/dynamic/add"/>
+        <viewElements xsi:type="dop-extension:ModifiedForm" id="_ENC_NV2sEfGvmuzulXFRIA" name="Add Dynamic">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_ENC_Nl2sEfGvmuzulXFRIA" name="Submit">
+            <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_ENC_N12sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_ENDmQF2sEfGvmuzulXFRIA" name="Peak Percentage">
+            <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_ENDmQV2sEfGvmuzulXFRIA" name="peakPercentage"/>
+          </viewComponentParts>
+          <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>
+        </viewElements>
+        <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="dop-extension:ModifiedAction" id="_ENDmQl2sEfGvmuzulXFRIA" name="Save Dynamic" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents xsi:type="dop-extension:ModifiedActionEvent" id="_ENDmQ12sEfGvmuzulXFRIA" name="then">
+          <outInteractionFlows xsi:type="dop-extension:ModifiedNavigationFlow" id="_ENDmRF2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0">
+            <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+          </outInteractionFlows>
+          <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0"/>
+        </actionEvents>
+        <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+      </interactionFlowModelElement>
+      <uses href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0"/>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_EM84kl2sEfGvmuzulXFRIA">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_ENE0YF2sEfGvmuzulXFRIA" name="PricingImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_iu-TEFN9EfGxn8QtHyjOLA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_EM9fsV2sEfGvmuzulXFRIA" name="peakPercentage">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_61H24FOBEfGxn8QtHyjOLA"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>

@@ -1,165 +1,117 @@
-<?xml version="1.0" encoding="ASCII"?>
-<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_lbzZkEzWEfGZ4ZceE57zww">
-  <interactionFlowModel id="_nu1MIEzWEfGZ4ZceE57zww">
-    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_nu3BUEzWEfGZ4ZceE57zww" name="Notification">
-      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_ocNPgEzWEfGZ4ZceE57zww" name="Notification Page">
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_D5WAEF2sEfGvmuzulXFRIA" name="reservation-uml">
+  <interactionFlowModel id="_D5WAEV2sEfGvmuzulXFRIA">
+    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_D5WAE12sEfGvmuzulXFRIA" name="Notification">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="VC_Notification" name="Table Notification Page">
         <annotations text="/notification"/>
         <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
         <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.5/@viewElementEvents.0/@outInteractionFlows.0"/>
-        <viewElementEvents id="_Y2fCYEzXEfGZ4ZceE57zww" name="Add Notification">
-          <outInteractionFlows xsi:type="core:NavigationFlow" id="_aMOGQEzXEfGZ4ZceE57zww" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
+        <viewElementEvents id="_D5WAMF2sEfGvmuzulXFRIA" name="Add">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WAMV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1"/>
         </viewElementEvents>
-        <viewElements xsi:type="ext:List" id="_YVRywEzXEfGZ4ZceE57zww" name="Table Notification">
-          <viewComponentParts xsi:type="core:DataBinding" id="_egy50EzXEfGZ4ZceE57zww" name="Notification List Data" uniformResourceIdentifier="call/notification/list">
-            <parameters id="_fdw4YEzXEfGZ4ZceE57zww" name="idNotification" direction="out"/>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_reI6AEzXEfGZ4ZceE57zww" name="Id Notification">
+        <viewElements xsi:type="ext:List" id="_D5WAFV2sEfGvmuzulXFRIA" name="Table Notification">
+          <viewElementEvents id="_D5WAOV2sEfGvmuzulXFRIA" name="Edit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WAOl2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3">
+              <parameterBindingGroup id="_D5WAO12sEfGvmuzulXFRIA">
+                <parameterBindings id="_D5WAPF2sEfGvmuzulXFRIA" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_D5WAFl2sEfGvmuzulXFRIA" name="List Notification" uniformResourceIdentifier="call/notification/list">
+            <parameters id="_D5WAF12sEfGvmuzulXFRIA" name="idNotification" direction="out"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D5WASV2sEfGvmuzulXFRIA" name="Idnotification">
               <featureConcept href="main.core#//@domainModel/@domainElements.18"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_rwcyAEzXEfGZ4ZceE57zww" name="Status Message">
-              <featureConcept href="main.core#//@domainModel/@domainElements.21"/>
-            </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_sxv28EzXEfGZ4ZceE57zww" name="Type Message">
-              <featureConcept href="main.core#//@domainModel/@domainElements.20"/>
-            </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_tLWpwEzXEfGZ4ZceE57zww" name="Message">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D5WAS12sEfGvmuzulXFRIA" name="Message">
               <featureConcept href="main.core#//@domainModel/@domainElements.19"/>
             </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D5WATV2sEfGvmuzulXFRIA" name="Typemessage">
+              <featureConcept href="main.core#//@domainModel/@domainElements.20"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D5WnIV2sEfGvmuzulXFRIA" name="Statusmessage">
+              <featureConcept href="main.core#//@domainModel/@domainElements.21"/>
+            </subViewComponentParts>
           </viewComponentParts>
         </viewElements>
       </interactionFlowModelElement>
-      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_V-VwkEzXEfGZ4ZceE57zww" name="Add Notification Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_D5WAMl2sEfGvmuzulXFRIA" name="Add Notification Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
         <annotations text="/notification/add"/>
-        <viewElements xsi:type="ext:Form" id="_63RAIEzXEfGZ4ZceE57zww" name="Add Notification Form">
-          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_Dm2mcEzYEfGZ4ZceE57zww" name="Save">
-            <outInteractionFlows xsi:type="core:NavigationFlow" id="_JOZdwEzYEfGZ4ZceE57zww" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
+        <viewElements xsi:type="ext:Form" id="_D5WAM12sEfGvmuzulXFRIA" name="Add Notification">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_D5WANF2sEfGvmuzulXFRIA" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WANV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
           </viewElementEvents>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_8JNJIEzXEfGZ4ZceE57zww" name="Status Message">
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_A81QMEzYEfGZ4ZceE57zww" name="Slot"/>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_D5ctxl2sEfGvmuzulXFRIA" name="Message">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5ctx12sEfGvmuzulXFRIA" name="message"/>
           </viewComponentParts>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_81Rk8EzXEfGZ4ZceE57zww" name="Type Message">
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_Bg94AEzYEfGZ4ZceE57zww" name="Slot"/>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_D5ctyF2sEfGvmuzulXFRIA" name="Typemessage">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5ctyV2sEfGvmuzulXFRIA" name="typeMessage"/>
           </viewComponentParts>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_9jDQ8EzXEfGZ4ZceE57zww" name="Message">
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_B1yRcEzYEfGZ4ZceE57zww" name="Slot"/>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_D5ctyl2sEfGvmuzulXFRIA" name="Statusmessage">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5cty12sEfGvmuzulXFRIA" name="statusMessage"/>
           </viewComponentParts>
         </viewElements>
       </interactionFlowModelElement>
-      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_BO8T4EzYEfGZ4ZceE57zww" name="Save Notification" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_D5WANl2sEfGvmuzulXFRIA" name="Save Notification" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
         <annotations text="POST"/>
-        <actionEvents id="_CQ8jcEzYEfGZ4ZceE57zww">
-          <outInteractionFlows xsi:type="core:NavigationFlow" id="_JwA9EEzYEfGZ4ZceE57zww" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        <actionEvents id="_D5WAN12sEfGvmuzulXFRIA" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WAOF2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_D5WAPV2sEfGvmuzulXFRIA" name="Edit Notification Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/notification/edit/:idNotification"/>
+        <viewElements xsi:type="ext:Form" id="_D5WAPl2sEfGvmuzulXFRIA" name="Edit Notification">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_D5WAQV2sEfGvmuzulXFRIA" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WAQl2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4">
+              <parameterBindingGroup id="_D5WAQ12sEfGvmuzulXFRIA">
+                <parameterBindings id="_D5WARF2sEfGvmuzulXFRIA" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_D5WAP12sEfGvmuzulXFRIA" name="Notification Data" uniformResourceIdentifier="call/notification/detail">
+            <parameters id="_D5WAQF2sEfGvmuzulXFRIA" name="idNotification" direction="inout"/>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_D5ctzl2sEfGvmuzulXFRIA" name="Message">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5ctz12sEfGvmuzulXFRIA" name="message"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_D5ct0F2sEfGvmuzulXFRIA" name="Typemessage">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5ct0V2sEfGvmuzulXFRIA" name="typeMessage"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_D5ct0l2sEfGvmuzulXFRIA" name="Statusmessage">
+              <annotations text="required"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D5ct012sEfGvmuzulXFRIA" name="statusMessage"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_D5WARV2sEfGvmuzulXFRIA" name="Update Notification" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_D5WARl2sEfGvmuzulXFRIA" name="idNotification"/>
+        <actionEvents id="_D5WAR12sEfGvmuzulXFRIA" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_D5WASF2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
         </actionEvents>
       </interactionFlowModelElement>
     </interactionFlowModelElements>
   </interactionFlowModel>
-  <domainModel id="_lbzZkUzWEfGZ4ZceE57zww">
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6HQEzWEfGZ4ZceE57zww" name="BookingTypeImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_doq7cELFEfGL-aoP5-C5zA"/>
+  <domainModel id="_D5WAEl2sEfGvmuzulXFRIA">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_D5dU0F2sEfGvmuzulXFRIA" name="NotificationImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_XJbxsELGEfGL-aoP5-C5zA"/>
     </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uUEzWEfGZ4ZceE57zww" name="idBooking">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_KzSe8ELHEfGL-aoP5-C5zA"/>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_D5WASl2sEfGvmuzulXFRIA" name="idNotification">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_PFW7oELIEfGL-aoP5-C5zA"/>
     </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uUUzWEfGZ4ZceE57zww" name="bookingDate">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_LQyTQELHEfGL-aoP5-C5zA"/>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_D5WATF2sEfGvmuzulXFRIA" name="message">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_SbB28ELIEfGL-aoP5-C5zA"/>
     </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uUkzWEfGZ4ZceE57zww" name="statusBooking">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_MTKWQELHEfGL-aoP5-C5zA"/>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_D5WnIF2sEfGvmuzulXFRIA" name="typeMessage">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_V7Lj8ELIEfGL-aoP5-C5zA"/>
     </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uU0zWEfGZ4ZceE57zww" name="totalPrice">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_Mk5mgELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uVEzWEfGZ4ZceE57zww" name="createdAt">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_MpGxEELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uVUzWEfGZ4ZceE57zww" name="idResource">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_k18doELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6uVkzWEfGZ4ZceE57zww" name="PricingImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_wd8_YELFEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uV0zWEfGZ4ZceE57zww" name="idPricing">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_qZ5gUELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uWEzWEfGZ4ZceE57zww" name="basePrice">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_tlEb0ELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uWUzWEfGZ4ZceE57zww" name="idResource">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#__eOj0ELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6uWkzWEfGZ4ZceE57zww" name="PaymentImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_TRaXQELGEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uW0zWEfGZ4ZceE57zww" name="idPayment">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_0Ozv8ELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uXEzWEfGZ4ZceE57zww" name="idBooking">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_39N7YELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uXUzWEfGZ4ZceE57zww" name="amount">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_-HSQ8ELHEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uXkzWEfGZ4ZceE57zww" name="statusPayment">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_BVbn8ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uX0zWEfGZ4ZceE57zww" name="metodePayment">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_Fmf0gELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6uYEzWEfGZ4ZceE57zww" name="NotificationImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_XJbxsELGEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uYUzWEfGZ4ZceE57zww" name="idNotification">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_PFW7oELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uYkzWEfGZ4ZceE57zww" name="message">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_SbB28ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uY0zWEfGZ4ZceE57zww" name="typeMessage">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_V7Lj8ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uZEzWEfGZ4ZceE57zww" name="statusMessage">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_YevF0ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6uZUzWEfGZ4ZceE57zww" name="CancellationImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_mdP6AELGEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uZkzWEfGZ4ZceE57zww" name="idCancellation">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_fQg7oELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uZ0zWEfGZ4ZceE57zww" name="idBooking">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_ixWlIELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uaEzWEfGZ4ZceE57zww" name="reason">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_kw1JkELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uaUzWEfGZ4ZceE57zww" name="cancelledAt">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_nLLsIELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6uakzWEfGZ4ZceE57zww" name="RatingImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_qH-fUELGEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ua0zWEfGZ4ZceE57zww" name="idRating">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_sQO6YELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ubEzWEfGZ4ZceE57zww" name="idResource">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_3rgD0ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ubUzWEfGZ4ZceE57zww" name="score">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_6qGi8ELIEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLDomainConcept" id="_lb6ubkzWEfGZ4ZceE57zww" name="ResourceImpl">
-      <classifier xsi:type="uml:Class" href="../reservation-uml/reservation-uml.uml#_dMTywELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ub0zWEfGZ4ZceE57zww" name="idResource">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_qxKe4ELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ucEzWEfGZ4ZceE57zww" name="name">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_wqGoMELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6ucUzWEfGZ4ZceE57zww" name="typeResource">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_0GBVcELJEfGL-aoP5-C5zA"/>
-    </domainElements>
-    <domainElements xsi:type="core:UMLStructuralFeature" id="_lb6uckzWEfGZ4ZceE57zww" name="location">
-      <structuralFeature xsi:type="uml:Property" href="../reservation-uml/reservation-uml.uml#_4iHtUELJEfGL-aoP5-C5zA"/>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_D5WnIl2sEfGvmuzulXFRIA" name="statusMessage">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_YevF0ELIEfGL-aoP5-C5zA"/>
     </domainElements>
   </domainModel>
 </core:IFMLModel>

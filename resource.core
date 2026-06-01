@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<core:IFMLModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://www.omg.org/spec/20130218/core" xmlns:ext="http://www.omg.org/spec/20130218/ext" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" id="_NlP48F2REfGjCoBCLIsS7g" name="reservation-uml">
+  <interactionFlowModel id="_NlP48V2REfGjCoBCLIsS7g">
+    <interactionFlowModelElements xsi:type="core:ModuleDefinition" id="_NlP4812REfGjCoBCLIsS7g" name="Resource">
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="VC_Resource" name="Table Resource Page">
+        <annotations text="/resource"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@actionEvents.0/@outInteractionFlows.0"/>
+        <inInteractionFlows xsi:type="core:NavigationFlow" href="main.core#//@interactionFlowModel/@interactionFlowModelElements.10/@viewElementEvents.0/@outInteractionFlows.0"/>
+        <viewElementEvents id="_NlP5EF2REfGjCoBCLIsS7g" name="Add">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5EV2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:List" id="_NlP49V2REfGjCoBCLIsS7g" name="Table Resource">
+          <viewElementEvents id="_NlP4-V2REfGjCoBCLIsS7g" name="Detail">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP4-l2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1">
+              <parameterBindingGroup id="_NlP4-12REfGjCoBCLIsS7g">
+                <parameterBindings id="_NlP4_F2REfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewElementEvents id="_NlP5GV2REfGjCoBCLIsS7g" name="Edit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5Gl2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5">
+              <parameterBindingGroup id="_NlP5G12REfGjCoBCLIsS7g">
+                <parameterBindings id="_NlP5HF2REfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_NlP49l2REfGjCoBCLIsS7g" name="List Resource" uniformResourceIdentifier="call/resource/list">
+            <parameters id="_NlP4912REfGjCoBCLIsS7g" name="idResource" direction="out"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlP5KV2REfGjCoBCLIsS7g" name="Idresource">
+              <featureConcept href="main.core#//@domainModel/@domainElements.6"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlQgAF2REfGjCoBCLIsS7g" name="Name">
+              <featureConcept href="main.core#//@domainModel/@domainElements.33"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlQgAl2REfGjCoBCLIsS7g" name="Typeresource">
+              <featureConcept href="main.core#//@domainModel/@domainElements.34"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_NlP5Cl2REfGjCoBCLIsS7g" name="Detail Resource Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/resource/:idResource"/>
+        <viewElementEvents id="_NlP5C12REfGjCoBCLIsS7g" name="Kembali">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5DF2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </viewElementEvents>
+        <viewElements xsi:type="ext:Details" id="_NlP5DV2REfGjCoBCLIsS7g" name="Detail Resource">
+          <viewElementEvents id="_NlP4_V2REfGjCoBCLIsS7g" name="Delete">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP4_l2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1">
+              <parameterBindingGroup id="_NlP4_12REfGjCoBCLIsS7g">
+                <parameterBindings id="_NlP5AF2REfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_NlP5D12REfGjCoBCLIsS7g" name="Detail Resource" uniformResourceIdentifier="call/resource/detail">
+            <parameters id="_NlP5Dl2REfGjCoBCLIsS7g" name="idResource"/>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlWmoF2REfGjCoBCLIsS7g" name="Idresource">
+              <featureConcept href="main.core#//@domainModel/@domainElements.6"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlWmoV2REfGjCoBCLIsS7g" name="Name">
+              <featureConcept href="main.core#//@domainModel/@domainElements.33"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlWmol2REfGjCoBCLIsS7g" name="Typeresource">
+              <featureConcept href="main.core#//@domainModel/@domainElements.34"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_NlWmo12REfGjCoBCLIsS7g" name="Location">
+              <featureConcept href="main.core#//@domainModel/@domainElements.35"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+        <viewElements xsi:type="ext:IFMLWindow" id="_NlP5AV2REfGjCoBCLIsS7g" name="Konfirmasi Hapus Resource" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0" isModal="true">
+          <parameters id="_NlP4-F2REfGjCoBCLIsS7g" name="idResource"/>
+          <viewElementEvents id="_NlP5Al2REfGjCoBCLIsS7g" name="Konfirmasi">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5A12REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2">
+              <parameterBindingGroup id="_NlP5BF2REfGjCoBCLIsS7g">
+                <parameterBindings id="_NlP5BV2REfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_NlP5Bl2REfGjCoBCLIsS7g" name="Delete Resource" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.1/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="DELETE"/>
+        <parameters id="_NlP5B12REfGjCoBCLIsS7g" name="idResource"/>
+        <actionEvents id="_NlP5CF2REfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5CV2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_NlP5El2REfGjCoBCLIsS7g" name="Add Resource Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="/resource/add"/>
+        <viewElements xsi:type="ext:Form" id="_NlP5E12REfGjCoBCLIsS7g" name="Add Resource">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_NlP5FF2REfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5FV2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.4"/>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_NlWmpl2REfGjCoBCLIsS7g" name="Name">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_NlWmp12REfGjCoBCLIsS7g" name="name"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_NlWmqF2REfGjCoBCLIsS7g" name="Typeresource">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_NlWmqV2REfGjCoBCLIsS7g" name="typeResource"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="ext:SimpleField" id="_NlWmql2REfGjCoBCLIsS7g" name="Location">
+            <annotations text="required"/>
+            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_NlWmq12REfGjCoBCLIsS7g" name="location"/>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_NlP5Fl2REfGjCoBCLIsS7g" name="Save Resource" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.3/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="POST"/>
+        <actionEvents id="_NlP5F12REfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5GF2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:ViewContainer" id="_NlP5HV2REfGjCoBCLIsS7g" name="Edit Resource Page" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewElementEvents.1/@outInteractionFlows.0">
+        <annotations text="/resource/edit/:idResource"/>
+        <viewElements xsi:type="ext:Form" id="_NlP5Hl2REfGjCoBCLIsS7g" name="Edit Resource">
+          <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_NlP5IV2REfGjCoBCLIsS7g" name="Submit">
+            <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5Il2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6">
+              <parameterBindingGroup id="_NlP5I12REfGjCoBCLIsS7g">
+                <parameterBindings id="_NlP5JF2REfGjCoBCLIsS7g" sourceParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewComponentParts.0/@parameters.0" targetParameter="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.6/@parameters.0"/>
+              </parameterBindingGroup>
+            </outInteractionFlows>
+          </viewElementEvents>
+          <viewComponentParts xsi:type="core:DataBinding" id="_NlP5H12REfGjCoBCLIsS7g" name="Resource Data" uniformResourceIdentifier="call/resource/detail">
+            <parameters id="_NlP5IF2REfGjCoBCLIsS7g" name="idResource" direction="inout"/>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_jgfmQF2nEfGvmuzulXFRIA" name="Name">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_q9PrsF2nEfGvmuzulXFRIA" name="name"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_kw6sUF2nEfGvmuzulXFRIA" name="Location">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_xZL0YF2nEfGvmuzulXFRIA" name="location"/>
+            </subViewComponentParts>
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_lsKzoF2nEfGvmuzulXFRIA" name="Type Resource">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_w20HIF2nEfGvmuzulXFRIA" name="typeResource"/>
+            </subViewComponentParts>
+          </viewComponentParts>
+        </viewElements>
+      </interactionFlowModelElement>
+      <interactionFlowModelElement xsi:type="core:IFMLAction" id="_NlP5JV2REfGjCoBCLIsS7g" name="Update Resource" inInteractionFlows="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.5/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0">
+        <annotations text="PUT"/>
+        <parameters id="_NlP5Jl2REfGjCoBCLIsS7g" name="idResource"/>
+        <actionEvents id="_NlP5J12REfGjCoBCLIsS7g" name="then">
+          <outInteractionFlows xsi:type="core:NavigationFlow" id="_NlP5KF2REfGjCoBCLIsS7g" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0"/>
+        </actionEvents>
+      </interactionFlowModelElement>
+    </interactionFlowModelElements>
+  </interactionFlowModel>
+  <domainModel id="_NlP48l2REfGjCoBCLIsS7g">
+    <domainElements xsi:type="core:UMLDomainConcept" id="_NlXNuF2REfGjCoBCLIsS7g" name="ResourceImpl">
+      <classifier xsi:type="uml:Class" href="reservation-uml.uml#_dMTywELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_NlP5Kl2REfGjCoBCLIsS7g" name="idResource">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_qxKe4ELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_NlQgAV2REfGjCoBCLIsS7g" name="name">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_wqGoMELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_NlQgA12REfGjCoBCLIsS7g" name="typeResource">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_0GBVcELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+    <domainElements xsi:type="core:UMLStructuralFeature" id="_NlQgBV2REfGjCoBCLIsS7g" name="location">
+      <structuralFeature xsi:type="uml:Property" href="reservation-uml.uml#_4iHtUELJEfGL-aoP5-C5zA"/>
+    </domainElements>
+  </domainModel>
+</core:IFMLModel>
