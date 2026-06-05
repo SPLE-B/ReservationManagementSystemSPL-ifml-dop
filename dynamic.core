@@ -19,7 +19,7 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_EM9fol2sEfGvmuzulXFRIA" name="dynamic" uniformResourceIdentifier="call/dynamic/list">
             <parameters id="_EM9fo12sEfGvmuzulXFRIA" name="idPricing" direction="out"/>
-            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EM9fsF2sEfGvmuzulXFRIA" name="Peakpercentage">
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EM9fsF2sEfGvmuzulXFRIA" name="Peak Percentage">
               <featureConcept href="RatingWithComment.core#//@domainModel/@domainElements.37"/>
             </subViewComponentParts>
             <modifies href="pricing.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>

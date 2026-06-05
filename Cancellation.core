@@ -20,16 +20,16 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="core:DataBinding" id="_D-Lcw12sEfGvmuzulXFRIA" name="List Cancellation" uniformResourceIdentifier="call/cancellation/list">
             <parameters id="_D-LcxF2sEfGvmuzulXFRIA" name="idCancellation" direction="out"/>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-Lc9l2sEfGvmuzulXFRIA" name="Idcancellation">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-Lc9l2sEfGvmuzulXFRIA" name="Id Cancellation">
               <featureConcept href="main.core#//@domainModel/@domainElements.23"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-Lc-F2sEfGvmuzulXFRIA" name="Idbooking">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-Lc-F2sEfGvmuzulXFRIA" name="Id Booking">
               <featureConcept href="main.core#//@domainModel/@domainElements.1"/>
             </subViewComponentParts>
             <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-Lc-l2sEfGvmuzulXFRIA" name="Reason">
               <featureConcept href="main.core#//@domainModel/@domainElements.25"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-MD0F2sEfGvmuzulXFRIA" name="Cancelledat">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_D-MD0F2sEfGvmuzulXFRIA" name="Cancelled at">
               <featureConcept href="main.core#//@domainModel/@domainElements.26"/>
             </subViewComponentParts>
           </viewComponentParts>
@@ -41,10 +41,6 @@
           <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_D-Lc4V2sEfGvmuzulXFRIA" name="Submit">
             <outInteractionFlows xsi:type="core:NavigationFlow" id="_D-Lc4l2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
           </viewElementEvents>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_D-RjYl2sEfGvmuzulXFRIA" name="Idbooking">
-            <annotations text="required"/>
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D-RjY12sEfGvmuzulXFRIA" name="idBooking"/>
-          </viewComponentParts>
           <viewComponentParts xsi:type="ext:SimpleField" id="_D-RjZF2sEfGvmuzulXFRIA" name="Reason">
             <annotations text="required"/>
             <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D-RjZV2sEfGvmuzulXFRIA" name="reason"/>
@@ -52,6 +48,11 @@
           <viewComponentParts xsi:type="ext:SimpleField" id="_D-RjZl2sEfGvmuzulXFRIA" name="Cancelledat">
             <annotations text="required"/>
             <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D-RjZ12sEfGvmuzulXFRIA" name="cancelledAt"/>
+          </viewComponentParts>
+          <viewComponentParts xsi:type="core:DataBinding" id="_BFlT0GBxEfGQtsJnVFgq8g" name="Booking List Data" uniformResourceIdentifier="call/bookingtype/list">
+            <subViewComponentParts xsi:type="ext:SelectionField" id="_Xc4tAGBxEfGQtsJnVFgq8g" name="Booking">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_bBv64GBxEfGQtsJnVFgq8g" name="idBooking" direction="inout"/>
+            </subViewComponentParts>
           </viewComponentParts>
         </viewElements>
       </interactionFlowModelElement>
@@ -77,7 +78,7 @@
               <annotations text="required"/>
               <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D-RjbV2sEfGvmuzulXFRIA" name="reason"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="ext:SimpleField" id="_D-Rjbl2sEfGvmuzulXFRIA" name="Cancelledat">
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_D-Rjbl2sEfGvmuzulXFRIA" name="Cancelled at">
               <annotations text="required"/>
               <subViewComponentParts xsi:type="ext:IFMLSlot" id="_D-Rjb12sEfGvmuzulXFRIA" name="cancelledAt"/>
             </subViewComponentParts>

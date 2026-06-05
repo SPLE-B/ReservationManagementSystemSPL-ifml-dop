@@ -28,8 +28,8 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="dop-extension:ModifiedDataBinding" id="_EvSwol2sEfGvmuzulXFRIA" name="cancellationpaid" uniformResourceIdentifier="call/cancellationpaid/list">
             <parameters id="_EvSwo12sEfGvmuzulXFRIA" name="idCancellation" direction="out"/>
-            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsF2sEfGvmuzulXFRIA" name="Refundamount" featureConcept="//@domainModel/@domainElements.1"/>
-            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsl2sEfGvmuzulXFRIA" name="Penaltyfee" featureConcept="//@domainModel/@domainElements.2"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsF2sEfGvmuzulXFRIA" name="Refund Amount" featureConcept="//@domainModel/@domainElements.1"/>
+            <subViewComponentParts xsi:type="dop-extension:AddedVisualizationAttribute" id="_EvSwsl2sEfGvmuzulXFRIA" name="Penalty Fee" featureConcept="//@domainModel/@domainElements.2"/>
             <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0/@viewComponentParts.0"/>
           </viewComponentParts>
           <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.0/@viewElements.0"/>
@@ -44,10 +44,10 @@
               <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0/@viewElementEvents.0/@outInteractionFlows.0"/>
             </outInteractionFlows>
           </viewElementEvents>
-          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3RF2sEfGvmuzulXFRIA" name="Refundamount">
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3RF2sEfGvmuzulXFRIA" name="Refund Amount">
             <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_EvY3RV2sEfGvmuzulXFRIA" name="refundAmount"/>
           </viewComponentParts>
-          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3Rl2sEfGvmuzulXFRIA" name="Penaltyfee">
+          <viewComponentParts xsi:type="dop-extension:AddedSimpleField" id="_EvY3Rl2sEfGvmuzulXFRIA" name="Penalty Fee">
             <subViewComponentParts xsi:type="dop-extension:AddedSlot" id="_EvY3R12sEfGvmuzulXFRIA" name="penaltyFee"/>
           </viewComponentParts>
           <modifies href="cancellation.core#//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.1/@viewElements.0"/>

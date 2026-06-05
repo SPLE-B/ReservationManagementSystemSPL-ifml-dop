@@ -20,14 +20,14 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="core:DataBinding" id="_DvlAFl2sEfGvmuzulXFRIA" name="List Pricing" uniformResourceIdentifier="call/pricing/list">
             <parameters id="_DvlAF12sEfGvmuzulXFRIA" name="idPricing" direction="out"/>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnIF2sEfGvmuzulXFRIA" name="Idpricing">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnIF2sEfGvmuzulXFRIA" name="Id Pricing">
               <featureConcept href="main.core#//@domainModel/@domainElements.8"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnIl2sEfGvmuzulXFRIA" name="Baseprice">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnIl2sEfGvmuzulXFRIA" name="Base Price">
               <annotations text="isCurrency"/>
               <featureConcept href="main.core#//@domainModel/@domainElements.9"/>
             </subViewComponentParts>
-            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnJF2sEfGvmuzulXFRIA" name="Idresource">
+            <subViewComponentParts xsi:type="core:VisualizationAttribute" id="_DvlnJF2sEfGvmuzulXFRIA" name="Id Resource">
               <featureConcept href="main.core#//@domainModel/@domainElements.6"/>
             </subViewComponentParts>
           </viewComponentParts>
@@ -39,13 +39,15 @@
           <viewElementEvents xsi:type="ext:OnSubmitEvent" id="_DvlANF2sEfGvmuzulXFRIA" name="Submit">
             <outInteractionFlows xsi:type="core:NavigationFlow" id="_DvlANV2sEfGvmuzulXFRIA" targetInteractionFlowElement="//@interactionFlowModel/@interactionFlowModelElements.0/@interactionFlowModelElement.2"/>
           </viewElementEvents>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_DvrGtV2sEfGvmuzulXFRIA" name="Baseprice">
+          <viewComponentParts xsi:type="ext:SimpleField" id="_DvrGtV2sEfGvmuzulXFRIA" name="Base Price">
             <annotations text="required"/>
             <subViewComponentParts xsi:type="ext:IFMLSlot" id="_DvrGtl2sEfGvmuzulXFRIA" name="basePrice"/>
           </viewComponentParts>
-          <viewComponentParts xsi:type="ext:SimpleField" id="_DvrGt12sEfGvmuzulXFRIA" name="Idresource">
-            <annotations text="required"/>
-            <subViewComponentParts xsi:type="ext:IFMLSlot" id="_DvrGuF2sEfGvmuzulXFRIA" name="idResource"/>
+          <viewComponentParts xsi:type="core:DataBinding" id="_EZhmQGBwEfGQtsJnVFgq8g" name="Resource List Data" uniformResourceIdentifier="call/resource/list">
+            <subViewComponentParts xsi:type="ext:SelectionField" id="_PPCXQGBwEfGQtsJnVFgq8g" name="Resource">
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_XSIrAGBwEfGQtsJnVFgq8g" name="idResource" direction="out"/>
+              <subViewComponentParts xsi:type="ext:IFMLSlot" id="_dN1NYGBwEfGQtsJnVFgq8g" name="name"/>
+            </subViewComponentParts>
           </viewComponentParts>
         </viewElements>
       </interactionFlowModelElement>
@@ -67,7 +69,7 @@
           </viewElementEvents>
           <viewComponentParts xsi:type="core:DataBinding" id="_DvlAP12sEfGvmuzulXFRIA" name="Pricing Data" uniformResourceIdentifier="call/pricing/detail">
             <parameters id="_DvlAQF2sEfGvmuzulXFRIA" name="idPricing" direction="inout"/>
-            <subViewComponentParts xsi:type="ext:SimpleField" id="_Dvrtwl2sEfGvmuzulXFRIA" name="Baseprice">
+            <subViewComponentParts xsi:type="ext:SimpleField" id="_Dvrtwl2sEfGvmuzulXFRIA" name="Base Price">
               <annotations text="required"/>
               <subViewComponentParts xsi:type="ext:IFMLSlot" id="_Dvrtw12sEfGvmuzulXFRIA" name="basePrice"/>
             </subViewComponentParts>
